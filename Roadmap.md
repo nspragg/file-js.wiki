@@ -7,8 +7,8 @@
 ### Editing operations
 - [ ] Support [setLine](https://github.com/nspragg/file-js/issues/11)
 - [ ] Support [deleteLine](https://github.com/nspragg/file-js/issues/12)
-- [ ] Support `getLines`
-- [ ] Support `concat`
+- [ ] Support [getLines](https://github.com/nspragg/file-js/issues/13)
+- [ ] Support [concat](https://github.com/nspragg/file-js/issues/14)
 - [ ] Support [asString](https://github.com/nspragg/file-js/issues/10)
 - [ ] Support `asArray`
 - [ ] Support `replace`
