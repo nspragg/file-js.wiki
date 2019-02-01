@@ -6,7 +6,7 @@
 
 ### Editing operations
 - [ ] Support [setLine](https://github.com/nspragg/file-js/issues/11)
-- [ ] Support `deleteLine`
+- [ ] Support [deleteLine](https://github.com/nspragg/file-js/issues/12)
 - [ ] Support `getLines`
 - [ ] Support `concat`
 - [ ] Support [asString](https://github.com/nspragg/file-js/issues/10)
