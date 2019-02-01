@@ -1,4 +1,4 @@
-## File-js Version 1 
+## Version 1 
 ### Recursive file operations
 - [ ] Recursive copying  - see [#2](https://github.com/nspragg/file-js/issues/2) 
 - [ ] Recursive deletion - see [#4](https://github.com/nspragg/file-js/issues/4) 
@@ -26,6 +26,6 @@
 ### Maintenance 
 - [ ] Update docs - [#3](https://github.com/nspragg/file-js/issues/3)
 
-## File-js Version 2
+## Version 2
 ### File creation
 - [ ] Touch files 
