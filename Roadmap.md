@@ -5,4 +5,10 @@
 - [ ] Recursive searching 
 
 ## Testing 
-- [] Increase test coverage - see [#8](https://github.com/nspragg/file-js/issues/8)
+- [ ] Increase test coverage - see [#8](https://github.com/nspragg/file-js/issues/8)
+
+## File creation 
+- [ ] Create intermediate directories - [#7](https://github.com/nspragg/file-js/issues/7)
+
+## Maintenance 
+- [ ] Update docs - [#3](https://github.com/nspragg/file-js/issues/3)
