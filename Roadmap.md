@@ -12,3 +12,7 @@
 
 ## Maintenance 
 - [ ] Update docs - [#3](https://github.com/nspragg/file-js/issues/3)
+
+## File-js Version 2
+## File creation
+- [] Touch files 
