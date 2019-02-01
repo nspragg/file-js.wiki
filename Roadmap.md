@@ -5,11 +5,11 @@
 - [ ] ~~Recursive searching~~
 
 ### Editing operations
-- [ ] Support `setLine`
+- [ ] Support [setLine](https://github.com/nspragg/file-js/issues/11)
 - [ ] Support `deleteLine`
 - [ ] Support `getLines`
 - [ ] Support `concat`
-- [ ] Support `asString`
+- [ ] Support [asString](https://github.com/nspragg/file-js/issues/10)
 - [ ] Support `asArray`
 - [ ] Support `replace`
 - [ ] Support `map`
