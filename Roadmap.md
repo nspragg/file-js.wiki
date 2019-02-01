@@ -4,6 +4,19 @@
 - [ ] Recursive deletion - see [#4](https://github.com/nspragg/file-js/issues/4) 
 - [ ] ~~Recursive searching~~
 
+### Editing operations
+- [ ] Support `setLine`
+- [ ] Support `deleteLine`
+- [ ] Support `getLines`
+- [ ] Support `concat
+- [ ] Support `asString`
+- [ ] Support `asArray`
+- [ ] Support `replace`
+- [ ] Support `map`
+- [ ] Support `filter`
+- [ ] Support `append`
+- [ ] Support `prepend`
+
 ### Testing 
 - [ ] Increase test coverage - see [#8](https://github.com/nspragg/file-js/issues/8)
 
