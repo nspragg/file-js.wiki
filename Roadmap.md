@@ -8,7 +8,7 @@
 - [ ] Support `setLine`
 - [ ] Support `deleteLine`
 - [ ] Support `getLines`
-- [ ] Support `concat
+- [ ] Support `concat`
 - [ ] Support `asString`
 - [ ] Support `asArray`
 - [ ] Support `replace`
